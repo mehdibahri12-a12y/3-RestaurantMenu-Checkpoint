@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Root & Revive - Healing Menu</title>
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            background-color: #F7F3E9;
+            margin: 0;
+            padding: 20px;
+            color: #3E3E3E;
+        }
+
+        h1 {
+            text-align: center;
+            color: #6B4F38;
+            font-size: 2.5rem; /* rem = scalable unit based on root font size (1rem = default browser font). 2.5rem makes the text size large while staying responsive. */
+            margin-bottom: 10px;
+            letter-spacing: -3px; /*close letter spacing for a rustic look */
+        }
+
+        h2 {
+            color: #8BAA78;
+            border-left: 6px solid #E7C55A;
+            padding-left: 10px;
+            margin-top: 40px;
+            margin-bottom: 10px;
+            font-size: 1.8rem;
+        }
+
+        ul { /* Remove bullets because each menu item is designed as a styled card */
+            list-style-type: none;
+            padding-left: 0;
+        } 
+
+        li {
+            background: #FFFFFF;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 6px rgba(169, 207, 232, 0.25); /* adds a soft shadow behind the element, lifted card effect */
+            border: 2px dashed rgba(139, 170, 120, 0.3);
+        }
+
+        strong { /* strong = bold/emphasis text */
+            color: #6B4F38;
+            font-size: 1.1rem;
+        }
+
+        li p {
+            margin: 5px 0 0;
+            color: #444;
+            line-height: 1.4rem; /* line-height controls spacing between lines of text */
+        }
+
+        body > p { /* Target ONLY <p> directly under <body>, which is the contact link one (avoids affecting the menu descriptions) */
+            text-align: center;
+        } 
+        
+        a {
+            color: #8BAA78;
+            text-decoration: none; /* text-decoration: none removes default underline on links so we can replace it with a custom dotted underline with border-bottom */
+            font-weight: bold;
+            border-bottom: 2px dotted #E7C55A;
+        }
+        a:hover {
+            color: #6B4F38;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Root & Revive - Healing Food Menu</h1>
+
+
+    <h2>Appetizers</h2>
+    <ul>
+        <li>
+            <strong>Living Sprout Salad</strong>
+            <p>A colorful mix of fresh sprouts (alfalfa, mung bean, broccoli) tossed with lemon, tahini, and
+                cold-pressed olive oil.</p>
+        </li>
+        <li>
+            <strong>Fermented Veggie Plate</strong>
+            <p>Homemade sauerkraut, pickled carrots, beet kvass cubes, and fermented garlic — a probiotic-rich start.
+            </p>
+        </li>
+        <li>
+            <strong>Activated Nut Platter</strong>
+            <p>Almonds, walnuts, pumpkin seeds, and sunflower seeds soaked for 12 hours and lightly dehydrated for
+                optimal digestion.</p>
+        </li>
+    </ul>
+
+    <h2>Main Courses</h2>
+    <ul>
+        <li>
+            <strong>24-Hour Sourdough Ancient Grain Bowl</strong>
+            <p>Einkorn sourdough bread served with organic avocado, cherry tomatoes, sprouts, and basil-infused olive
+                oil.</p>
+        </li>
+        <li>
+            <strong>Sprouted Lentil Stew</strong>
+            <p>Slow-cooked sprouted lentils with turmeric, garlic, and root vegetables, served in a handmade ceramic
+                bowl.</p>
+        </li>
+        <li>
+            <strong>Pasture-Raised Herb Chicken</strong>
+            <p>Organic chicken roasted in cast iron with rosemary, lemon, and garden vegetables — no toxins, no
+                shortcuts.</p>
+        </li>
+    </ul>
+
+    <h2>Desserts</h2>
+    <ul>
+        <li>
+            <strong>Coconut Kefir Parfait</strong>
+            <p>Homemade coconut kefir layered with berries, raw honey, and chia seeds soaked overnight.</p>
+        </li>
+        <li>
+            <strong>Einkorn Cinnamon Bliss Cookies</strong>
+            <p>Made from freshly milled einkorn flour, raw butter, cinnamon, and a touch of maple syrup.</p>
+        </li>
+        <li>
+            <strong>Raw Cacao Avocado Mousse</strong>
+            <p>Creamy dessert made with raw cacao, ripe avocado, dates, and vanilla — no sugar, no dairy, just plants.
+            </p>
+        </li>
+    </ul>
+
+    <br>
+    
+    <p><a href="">Contact us for reservations</a></p>
+</body>
+
+</html>
